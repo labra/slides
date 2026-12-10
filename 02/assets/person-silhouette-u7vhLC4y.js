@@ -1,0 +1,1 @@
+var e=`/slides/02/images/person-silhouette.png`;export{e as t};

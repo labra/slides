@@ -1,0 +1,1 @@
+var e=`/slides/02/images/robot-pointing.jpg`;export{e as t};

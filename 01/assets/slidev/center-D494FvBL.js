@@ -1,0 +1,1 @@
+import{E as e,Q as t,Y as n,k as r}from"../modules/shiki-S3aJ55fZ.js";import{t as i}from"../_plugin-vue_export-helper-BDNMzG2s.js";var a={},o={class:`slidev-layout center h-full grid place-content-center`},s={class:`my-auto`};function c(i,a){return n(),r(`div`,o,[e(`div`,s,[t(i.$slots,`default`)])])}var l=i(a,[[`render`,c]]);export{l as t};

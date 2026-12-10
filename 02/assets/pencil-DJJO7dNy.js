@@ -1,0 +1,1 @@
+var e=`/slides/02/images/pencil.png`;export{e as t};

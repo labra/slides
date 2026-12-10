@@ -1,0 +1,1 @@
+var e=`/slides/01/assets/rudof_wasm_bg-C5sAC6MU.wasm`;export{e as default};

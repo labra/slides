@@ -1,0 +1,1 @@
+var e=`/slides/01/images/book-validating-rdf-data.jpg`;export{e as t};

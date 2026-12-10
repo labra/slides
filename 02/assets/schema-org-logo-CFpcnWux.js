@@ -1,0 +1,1 @@
+var e=`/slides/02/images/schema-org-logo.png`;export{e as t};

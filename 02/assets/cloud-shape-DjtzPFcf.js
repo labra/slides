@@ -1,0 +1,1 @@
+var e=`/slides/02/images/cloud-shape.png`;export{e as t};

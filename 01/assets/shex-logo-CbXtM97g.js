@@ -1,0 +1,1 @@
+var e=`/slides/01/images/shex-logo.png`;export{e as t};

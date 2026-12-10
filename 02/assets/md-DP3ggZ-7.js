@@ -1,0 +1,10 @@
+import{t as e}from"./slidev/CodeBlockWrapper-y2o1PmZq.js";import{t}from"./T-CMkIlkOj.js";import{A as n,D as r,E as i,Et as a,F as o,Ot as s,Q as c,ct as l,j as u,k as d,q as f,st as p}from"./modules/shiki-Db6VXldY.js";import{t as m}from"./slidev/default-CQdctddU.js";import{dt as h,ut as g}from"./index-CBtgYhAn.js";var _={class:`pp`},v={class:`pp-box pp-text pp-fit`,style:{left:`17.5%`,top:`20.6%`,width:`63.8%`,height:`22.9%`,"font-size":`25.7px`,"--pp-spc":`9.2px`,"line-height":`1.1`,"white-space":`nowrap`}},y={class:`pp-box pp-code pp-fit`,style:{left:`18.1%`,top:`29%`,width:`54.1%`,height:`41.8%`,"font-size":`16.5px`,background:`#FFFFFF`,border:`1px solid #5B9BD5`}},b={__name:`intro_semantic_web.md__slidev_33`,setup(b){let{$slidev:x,$nav:S,$clicksContext:C,$clicks:w,$page:T,$renderContext:E,$frontmatter:D}=h();return C.setup(),(h,b)=>{let x=t,S=e,C=c(`fit`);return f(),r(m,s(o(a(g)(a(D),32))),{default:p(()=>[i(`h1`,null,[u(x,{en:`HTTP responses`,es:`Respuestas HTTP`})]),i(`div`,_,[i(`div`,v,[u(x,{en:`Example`,es:`Ejemplo`})]),l((f(),d(`div`,y,[u(S,{title:``,ranges:[]},{default:p(()=>[...b[0]||=[i(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[i(`code`,{class:`language-txt`},[i(`span`,{class:`line`},[i(`span`,null,`HTTP/1.1 200 OK`)]),n(`
+`),i(`span`,{class:`line`},[i(`span`,null,`Date: Fri, 17 Nov 2006 15:36:32 GMT`)]),n(`
+`),i(`span`,{class:`line`},[i(`span`,null,`Server: Apache`)]),n(`
+`),i(`span`,{class:`line`},[i(`span`,null,`Last-Modified: Fri, 17 Nov 2006 09:05:32 GMT`)]),n(`
+`),i(`span`,{class:`line`},[i(`span`,null,`Content-length: 43305`)]),n(`
+`),i(`span`,{class:`line`},[i(`span`,null,`Content-type: text/html`)]),n(`
+`),i(`span`,{class:`line`},[i(`span`,null,`<!DOCTYPE html>`)]),n(`
+`),i(`span`,{class:`line`},[i(`span`,null,`<html>`)]),n(`
+`),i(`span`,{class:`line`},[i(`span`,null,` …`)]),n(`
+`),i(`span`,{class:`line`},[i(`span`,null,`</html>`)])])],-1)]]),_:1})])),[[C]])])]),_:1},16)}}};export{b as default};

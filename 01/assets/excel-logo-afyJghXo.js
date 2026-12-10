@@ -1,0 +1,1 @@
+var e=`/slides/01/images/dublin-core-logo.png`,t=`/slides/01/images/excel-logo.png`;export{e as n,t};

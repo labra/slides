@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semantic Web and Open Data - Slidev</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200;400;600&family=Fira+Code:wght@200;400;600&display=swap" type="text/css">
+<link rel="preload" as="image" href="/slides/02/images/book-web-semantica.jpg">
+<link rel="preload" as="image" href="/slides/02/images/book-validating-rdf-data.jpg">
+<link rel="preload" as="image" href="/slides/02/images/book-knowledge-graphs.jpg">
+<link rel="preload" as="image" href="/slides/02/images/oviedo-map.jpg">
+<link rel="preload" as="image" href="/slides/02/images/cabo-penas.jpg">
+<link rel="preload" as="image" href="/slides/02/images/asturias-mountains.jpg">
+<link rel="preload" as="image" href="/slides/02/images/covadonga.jpg">
+<link rel="preload" as="image" href="/slides/02/images/book-this-is-for-everyone.jpg">
+<link rel="preload" as="image" href="/slides/02/images/vint-cerf-bob-kahn.jpg">
+<link rel="preload" as="image" href="/slides/02/images/jon-postel.png">
+<link rel="preload" as="image" href="/slides/02/images/paul-mockapetris.png">
+<link rel="preload" as="image" href="/slides/02/images/vannevar-bush.png">
+<link rel="preload" as="image" href="/slides/02/images/ted-nelson.jpg">
+<link rel="preload" as="image" href="/slides/02/images/douglas-engelbart.jpg">
+<link rel="preload" as="image" href="/slides/02/images/tim-berners-lee-next.png">
+<link rel="preload" as="image" href="/slides/02/images/mosaic-browser.jpg">
+<link rel="preload" as="image" href="/slides/02/images/mosaic-communications-page.jpg">
+<link rel="preload" as="image" href="/slides/02/images/nextstep-first-browser.png">
+<link rel="preload" as="image" href="/slides/02/images/jerry-yang-david-filo.jpg">
+<link rel="preload" as="image" href="/slides/02/images/jeff-bezos.png">
+<link rel="preload" as="image" href="/slides/02/images/pierre-omidyar.jpg">
+<link rel="preload" as="image" href="/slides/02/images/windows-95-launch.jpg">
+<link rel="preload" as="image" href="/slides/02/images/larry-page.jpg">
+<link rel="preload" as="image" href="/slides/02/images/sergey-brin.png">
+<link rel="preload" as="image" href="/slides/02/images/nasdaq-dotcom-bubble.jpg">
+<link rel="preload" as="image" href="/slides/02/images/jimmy-wales.jpg">
+<link rel="preload" as="image" href="/slides/02/images/larry-sanger.jpg">
+<link rel="preload" as="image" href="/slides/02/images/tim-oreilly-web20-expo.jpg">
+<link rel="preload" as="image" href="/slides/02/images/html5-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/steve-jobs-html5.jpg">
+<link rel="preload" as="image" href="/slides/02/images/youtube-founders.jpg">
+<link rel="preload" as="image" href="/slides/02/images/chrome-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/linkedin-profile.jpg">
+<link rel="preload" as="image" href="/slides/02/images/facebook-profile.jpg">
+<link rel="preload" as="image" href="/slides/02/images/twitter-profile.jpg">
+<link rel="preload" as="image" href="/slides/02/images/satoshi-nakamoto-statue.jpg">
+<link rel="preload" as="image" href="/slides/02/images/smartwatch.jpg">
+<link rel="preload" as="image" href="/slides/02/images/solana-logo.jpg">
+<link rel="preload" as="image" href="/slides/02/images/sam-altman.jpg">
+<link rel="preload" as="image" href="/slides/02/images/column.jpg">
+<link rel="preload" as="image" href="/slides/02/images/laptop-icon.jpg">
+<link rel="preload" as="image" href="/slides/02/images/server-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/producer.png">
+<link rel="preload" as="image" href="/slides/02/images/image-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/stock-market-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/bank-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/robot-arm.png">
+<link rel="preload" as="image" href="/slides/02/images/image-file-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/weather-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/person-silhouette.png">
+<link rel="preload" as="image" href="/slides/02/images/dog-no-me-abandones.jpg">
+<link rel="preload" as="image" href="/slides/02/images/tim-berners-lee-crisps.jpg">
+<link rel="preload" as="image" href="/slides/02/images/crisps-bag.jpg">
+<link rel="preload" as="image" href="/slides/02/images/tim-berners-lee-portrait.jpg">
+<link rel="preload" as="image" href="/slides/02/images/laptop-google-search.jpg">
+<link rel="preload" as="image" href="/slides/02/images/robot-pointing.jpg">
+<link rel="preload" as="image" href="/slides/02/images/boy-pointing.png">
+<link rel="preload" as="image" href="/slides/02/images/fernando-alonso.jpg">
+<link rel="preload" as="image" href="/slides/02/images/writer-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/tree.jpg">
+<link rel="preload" as="image" href="/slides/02/images/tree-cartoon.png">
+<link rel="preload" as="image" href="/slides/02/images/computer-user-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/publisher-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/pdf-file-icon.jpg">
+<link rel="preload" as="image" href="/slides/02/images/jpg-file-icon.jpg">
+<link rel="preload" as="image" href="/slides/02/images/angry-comic-bubble.jpg">
+<link rel="preload" as="image" href="/slides/02/images/html-file-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/circuit-board.jpg">
+<link rel="preload" as="image" href="/slides/02/images/elephant-laptop.jpg">
+<link rel="preload" as="image" href="/slides/02/images/magnifier-globe-people.png">
+<link rel="preload" as="image" href="/slides/02/images/figure-peeling-page.jpg">
+<link rel="preload" as="image" href="/slides/02/images/girl-chemistry-experiment.jpg">
+<link rel="preload" as="image" href="/slides/02/images/crowd.jpg">
+<link rel="preload" as="image" href="/slides/02/images/money-euros.jpg">
+<link rel="preload" as="image" href="/slides/02/images/crowd-leader.jpg">
+<link rel="preload" as="image" href="/slides/02/images/leaking-bucket.jpg">
+<link rel="preload" as="image" href="/slides/02/images/quality-cubes.jpg">
+<link rel="preload" as="image" href="/slides/02/images/skydiver.jpg">
+<link rel="preload" as="image" href="/slides/02/images/question-mark-icon.jpg">
+<link rel="preload" as="image" href="/slides/02/images/puzzle-pieces.jpg">
+<link rel="preload" as="image" href="/slides/02/images/accessibility-icon.gif">
+<link rel="preload" as="image" href="/slides/02/images/reader-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/five-star-open-data.png">
+<link rel="preload" as="image" href="/slides/02/images/black-box.jpg">
+<link rel="preload" as="image" href="/slides/02/images/numbers-text-file.png">
+<link rel="preload" as="image" href="/slides/02/images/excel-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/puzzle-piece.jpg">
+<link rel="preload" as="image" href="/slides/02/images/web-page-icon.png">
+<link rel="preload" as="image" href="/slides/02/images/molecule-globe.jpg">
+<link rel="preload" as="image" href="/slides/02/images/lod-cloud-2007.png">
+<link rel="preload" as="image" href="/slides/02/images/lod-cloud-2008.png">
+<link rel="preload" as="image" href="/slides/02/images/lod-cloud-2009.png">
+<link rel="preload" as="image" href="/slides/02/images/lod-cloud-2010.jpg">
+<link rel="preload" as="image" href="/slides/02/images/lod-cloud-2011.jpg">
+<link rel="preload" as="image" href="/slides/02/images/lod-cloud-2014.jpg">
+<link rel="preload" as="image" href="/slides/02/images/lod-cloud-2017.jpg">
+<link rel="preload" as="image" href="/slides/02/images/lod-cloud-2020.jpg">
+<link rel="preload" as="image" href="/slides/02/images/real-time-linked-dataspace.png">
+<link rel="preload" as="image" href="/slides/02/images/data-gov-uk.jpg">
+<link rel="preload" as="image" href="/slides/02/images/charles-goldfarb.jpg">
+<link rel="preload" as="image" href="/slides/02/images/tim-bray.jpg">
+<link rel="preload" as="image" href="/slides/02/images/html-order-table.jpg">
+<link rel="preload" as="image" href="/slides/02/images/douglas-crockford.jpg">
+<link rel="preload" as="image" href="/slides/02/images/google-knowledge-graph-1.png">
+<link rel="preload" as="image" href="/slides/02/images/google-knowledge-graph-2.png">
+<link rel="preload" as="image" href="/slides/02/images/google-knowledge-graph-3.png">
+<link rel="preload" as="image" href="/slides/02/images/tim-berners-lee.jpg">
+<link rel="preload" as="image" href="/slides/02/images/london.jpg">
+<link rel="preload" as="image" href="/slides/02/images/map-uk.png">
+<link rel="preload" as="image" href="/slides/02/images/cern.jpg">
+<link rel="preload" as="image" href="/slides/02/images/princess-of-asturias-awards-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/vint-cerf.jpg">
+<link rel="preload" as="image" href="/slides/02/images/map-spain.png">
+<link rel="preload" as="image" href="/slides/02/images/map-switzerland.png">
+<link rel="preload" as="image" href="/slides/02/images/map-france.jpg">
+<link rel="preload" as="image" href="/slides/02/images/map-usa.png">
+<link rel="preload" as="image" href="/slides/02/images/google-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/google-knowledge-graph-links.png">
+<link rel="preload" as="image" href="/slides/02/images/google-search-oviedo.jpg">
+<link rel="preload" as="image" href="/slides/02/images/google-rich-snippets.jpg">
+<link rel="preload" as="image" href="/slides/02/images/wikidata-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/wikipedia-tim-berners-lee-en.png">
+<link rel="preload" as="image" href="/slides/02/images/wikidata-q80.png">
+<link rel="preload" as="image" href="/slides/02/images/wikipedia-tim-berners-lee-bihari.png">
+<link rel="preload" as="image" href="/slides/02/images/rdf-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/owl-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/sparql-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/wikipedia-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/freebase-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/rdf-graph-tim-berners-lee.png">
+<link rel="preload" as="image" href="/slides/02/images/pencil.png">
+<link rel="preload" as="image" href="/slides/02/images/rdf-graph-formal-definition.png">
+<link rel="preload" as="image" href="/slides/02/images/sparql-example-graph.png">
+<link rel="preload" as="image" href="/slides/02/images/balance-scale.jpg">
+<link rel="preload" as="image" href="/slides/02/images/cloud-shape.png">
+<link rel="preload" as="image" href="/slides/02/images/george-box.jpg">
+<link rel="preload" as="image" href="/slides/02/images/rdf-graph-schema-example.png">
+<link rel="preload" as="image" href="/slides/02/images/rdf-molecule.png">
+<link rel="preload" as="image" href="/slides/02/images/consumer.png">
+<link rel="preload" as="image" href="/slides/02/images/person-green-suit.png">
+<link rel="preload" as="image" href="/slides/02/images/person-orange.png">
+<link rel="preload" as="image" href="/slides/02/images/shex-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/shex-logo-square.png">
+<link rel="preload" as="image" href="/slides/02/images/shex-books-uml.png">
+<link rel="preload" as="image" href="/slides/02/images/shex-uml-adult-person.png">
+<link rel="preload" as="image" href="/slides/02/images/heart-diagram.jpg">
+<link rel="preload" as="image" href="/slides/02/images/animal-cell-diagram.jpg">
+<link rel="preload" as="image" href="/slides/02/images/airplane-cutaway.jpg">
+<link rel="preload" as="image" href="/slides/02/images/cow-skeleton.jpg">
+<link rel="preload" as="image" href="/slides/02/images/beef-cuts.jpg">
+<link rel="preload" as="image" href="/slides/02/images/beating-heart.gif">
+<link rel="preload" as="image" href="/slides/02/images/llull-tree-of-knowledge.jpg">
+<link rel="preload" as="image" href="/slides/02/images/uml-class-diagram-vending-machine.png">
+<link rel="preload" as="image" href="/slides/02/images/owl-icon-blue.png">
+<link rel="preload" as="image" href="/slides/02/images/tug-of-war.jpg">
+<link rel="preload" as="image" href="/slides/02/images/owl-wol-drawing.png">
+<link rel="preload" as="image" href="/slides/02/images/protege-screenshot.jpg">
+<link rel="preload" as="image" href="/slides/02/images/rdf-in-html-comments.jpg">
+<link rel="preload" as="image" href="/slides/02/images/html-link-rdf-1.jpg">
+<link rel="preload" as="image" href="/slides/02/images/html-link-rdf-2.jpg">
+<link rel="preload" as="image" href="/slides/02/images/schema-org-logo.png">
+<link rel="preload" as="image" href="/slides/02/images/schema-org-adoption-chart.png">
+<link rel="preload" as="image" href="/slides/02/images/llm-capabilities-tree.gif">
+<link rel="preload" as="image" href="/slides/02/images/stochastic-parrot.png">
+<link rel="preload" as="image" href="/slides/02/images/mystery-box.jpg">
+<link rel="preload" as="image" href="/slides/02/images/blue-checkmark.png">
+<link rel="preload" as="image" href="/slides/02/images/work-in-progress-sign.png">
+<link rel="preload" as="image" href="/slides/02/images/size-isnt-everything.jpg">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/slidevjs/slidev/assets/favicon.png">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta property="slidev:version" content="53.2.1">
+<meta property="og:title" content="Semantic Web and Open Data - Slidev">  <script type="module" crossorigin src="/slides/02/assets/index-CBtgYhAn.js"></script>
+  <link rel="modulepreload" crossorigin href="/slides/02/assets/rolldown-runtime-BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/slides/02/assets/modules/shiki-Db6VXldY.js">
+  <link rel="modulepreload" crossorigin href="/slides/02/assets/dist-B3bm8844.js">
+  <link rel="modulepreload" crossorigin href="/slides/02/assets/slidev/utils-FLv8N4HL.js">
+  <link rel="modulepreload" crossorigin href="/slides/02/assets/modules/vue-CvEwH9zw.js">
+  <link rel="modulepreload" crossorigin href="/slides/02/assets/_plugin-vue_export-helper-BDNMzG2s.js">
+  <link rel="stylesheet" crossorigin href="/slides/02/assets/modules/shiki-V4-KMA-J.css">
+  <link rel="stylesheet" crossorigin href="/slides/02/assets/index-B6utcxs7.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="mermaid-rendering-container"></div>
+  
+</body>
+</html>

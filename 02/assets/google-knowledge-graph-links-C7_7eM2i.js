@@ -1,0 +1,1 @@
+var e=`/slides/02/images/google-knowledge-graph-links.png`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/slides/02/images/rdf-logo.png`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/slides/02/images/laptop-icon.jpg`,t=`/slides/02/images/server-icon.png`;export{e as n,t};

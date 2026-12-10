@@ -1,0 +1,1 @@
+var e=`/slides/01/images/light-bulb.png`;export{e as t};

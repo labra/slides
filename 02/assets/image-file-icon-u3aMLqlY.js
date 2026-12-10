@@ -1,0 +1,1 @@
+var e=`/slides/02/images/image-file-icon.png`;export{e as t};

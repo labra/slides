@@ -1,0 +1,1 @@
+var e=`/slides/02/images/book-knowledge-graphs.jpg`;export{e as t};

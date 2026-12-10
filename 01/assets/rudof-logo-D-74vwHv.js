@@ -1,0 +1,1 @@
+var e=`/slides/01/images/rudof-logo.png`;export{e as t};

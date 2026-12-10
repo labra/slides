@@ -1,0 +1,1 @@
+var e=`/slides/02/images/tim-berners-lee-crisps.jpg`,t=`/slides/02/images/crisps-bag.jpg`;export{e as n,t};

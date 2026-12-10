@@ -1,0 +1,20 @@
+import{t as e}from"./slidev/CodeBlockWrapper-y2o1PmZq.js";import{n as t,t as n}from"./En-DytLlsQI.js";import{t as r}from"./T-CMkIlkOj.js";import{A as i,D as a,E as o,Et as s,F as c,Ot as l,Q as u,ct as d,j as f,k as p,q as m,st as h}from"./modules/shiki-Db6VXldY.js";import{t as g}from"./slidev/default-CQdctddU.js";import{dt as _,ut as v}from"./index-CBtgYhAn.js";var y={class:`pp`},b={class:`pp-box pp-text pp-fit pp-list pp-nobullet`,style:{left:`7.2%`,top:`25.3%`,width:`67.5%`,height:`66%`,"font-size":`20px`,"--pp-spc":`9.2px`,"line-height":`1.1`}},x={class:`pp-box pp-code pp-fit`,style:{left:`17.7%`,top:`54.1%`,width:`31.7%`,height:`43.7%`,"font-size":`14.7px`,background:`#FFFFFF`,border:`1px solid #000000`}},S={class:`pp-box pp-code pp-fit`,style:{left:`52.3%`,top:`54.1%`,width:`31.9%`,height:`43.7%`,"font-size":`14.7px`,background:`#FFFFFF`,border:`1px solid #000000`}},C={__name:`open_data.md__slidev_137`,setup(C){let{$slidev:w,$nav:T,$clicksContext:E,$clicks:D,$page:O,$renderContext:k,$frontmatter:A}=_();return E.setup(),(_,C)=>{let w=r,T=n,E=t,D=e,O=u(`fit`);return m(),a(g,l(c(s(v)(s(A),136))),{default:h(()=>[o(`h1`,null,[f(w,{en:`YAML. Data types and References`,es:`YAML. Tipos de datos y Referencias`})]),o(`div`,y,[d((m(),p(`div`,b,[f(T,null,{default:h(()=>[...C[0]||=[o(`ul`,null,[o(`li`,null,`Data types can be defined with !!`),o(`li`,null,[i(`References `),o(`ul`,null,[o(`li`,null,`&nombre: defines a value`),o(`li`,null,`*nombre: reference to a value`),o(`li`,null,`<<: Merges key/value pairs`)])])],-1)]]),_:1}),f(E,null,{default:h(()=>[...C[1]||=[o(`ul`,null,[o(`li`,null,`Pueden definirse tipos de datos mediante !!`),o(`li`,null,[i(`Referencias `),o(`ul`,null,[o(`li`,null,`&nombre: define un valor`),o(`li`,null,`*nombre: referencia a un valor`),o(`li`,null,`<<: Mezcla parejas de clave/valor`)])])],-1)]]),_:1})])),[[O]]),d((m(),p(`div`,x,[f(D,{title:``,ranges:[]},{default:h(()=>[...C[2]||=[o(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[o(`code`,{class:`language-txt`},[o(`span`,{class:`line`},[o(`span`,null,`---`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`ingredientes: `)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`   Cabrales:  &id001`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        nombre :  Queso Cabrales`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        tipo: Queso`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        cantidad: !!integer 1`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`   Edam: `)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        <<: *id001`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        nombre : Queso Edam`)])])],-1)]]),_:1})])),[[O]]),d((m(),p(`div`,S,[f(D,{title:``,ranges:[]},{default:h(()=>[...C[3]||=[o(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[o(`code`,{class:`language-txt`},[o(`span`,{class:`line`},[o(`span`,null,`---`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`ingredientes: `)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`   Cabrales:  &id001`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        nombre :  Queso Cabrales`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        tipo: Queso`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        cantidad: !!integer 1`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`   Edam: `)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        nombre : Queso Edam`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        tipo: Queso`)]),i(`
+`),o(`span`,{class:`line`},[o(`span`,null,`        cantidad: !!integer 1`)])])],-1)]]),_:1})])),[[O]])])]),_:1},16)}}};export{C as default};
