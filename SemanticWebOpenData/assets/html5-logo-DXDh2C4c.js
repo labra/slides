@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/images/html5-logo.png`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/book-knowledge-graphs-7tOQxS17.jpg`;export{e as t};

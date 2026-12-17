@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASW · 11 · Distributed systems &#x2F; Sistemas distribuidos - Slidev</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arial:wght@200;400;600&family=Fira+Code:wght@200;400;600&display=swap" type="text/css">
+<link rel="preload" as="image" href="/slides/ASW11/images/distributedbigdatasystems-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/distributedbigdatasystems-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/ws-3-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/ws-3-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/ws-4.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/ws-5-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/ws-5-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/ws-6-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/ws-6-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/rest.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/rest-uniform-interface-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/rest-uniform-interface-2-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/rest-uniform-interface-3-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/rest-uniform-interface-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/rest-3-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/rest-3-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/resilience.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/scalability-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/scalability-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/scalability-2-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/scalability-2-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/scalability-3-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/scalability-3-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/scalability-4-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/scalability-4-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/scalability-5.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/traditional-applications-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/traditional-applications-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/with-microservices-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/with-microservices-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/microservices-structural-decay-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/microservices-structural-decay-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/graphql-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/graphql-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/sidecar-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/sidecar-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/strangler-fig-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/strangler-fig-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/access-token-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/access-token-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/other-microservices-patterns-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/other-microservices-patterns-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-1-mapper-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-1-mapper-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-2-merge-and-sort-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-2-merge-and-sort-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-2-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-2-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-3-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-3-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-4-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-4-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-5-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-5-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-6-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/step-3-reducers-6-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-general-scheme-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-general-scheme-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-count-words-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-count-words-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-count-words-2-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-count-words-2-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-count-words-3-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-count-words-3-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-file-system-en.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/mapreduce-file-system-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/lambda-architecture.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/lambda-architecture-2-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/lambda-architecture-2-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/lambda-architecture-8-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/lambda-architecture-8-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/kappa-architecture.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/kappa-architecture-2-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/kappa-architecture-2-es.png">
+<link rel="preload" as="image" href="/slides/ASW11/images/kappa-architecture-7-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW11/images/kappa-architecture-7-es.jpg">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/slidevjs/slidev/assets/favicon.png">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta property="slidev:version" content="53.2.1">
+<meta name="description" content="&quot;Software Architecture – Distributed, scalable and Big Data systems (EN/ES)&quot;">
+<meta property="og:title" content="ASW · 11 · Distributed systems / Sistemas distribuidos - Slidev">
+<meta property="og:description" content="&quot;Software Architecture – Distributed, scalable and Big Data systems (EN/ES)&quot;">  <script type="module" crossorigin src="/slides/ASW11/assets/index-xTnfCOT-.js"></script>
+  <link rel="modulepreload" crossorigin href="/slides/ASW11/assets/rolldown-runtime-BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/slides/ASW11/assets/modules/shiki-DftE4fZS.js">
+  <link rel="modulepreload" crossorigin href="/slides/ASW11/assets/modules/vue-CIDTSO4C.js">
+  <link rel="stylesheet" crossorigin href="/slides/ASW11/assets/modules/shiki-V4-KMA-J.css">
+  <link rel="stylesheet" crossorigin href="/slides/ASW11/assets/index-DV_hyQ-E.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="mermaid-rendering-container"></div>
+  
+</body>
+</html>

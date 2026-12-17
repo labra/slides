@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASW · 12 · Allocation &#x2F; Disposición - Slidev</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arial:wght@200;400;600&family=Fira+Code:wght@200;400;600&display=swap" type="text/css">
+<link rel="preload" as="image" href="/slides/ASW12/images/allocation-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/allocation-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/packaging-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/packaging-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/distribution-channels.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/distribution-channels-2.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/execution-environments.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/physical-hosts-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/physical-hosts-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/system-virtual-machines.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/containers-docker-en.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/containers-docker-es.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/docker-example-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/docker-example-2-en.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/docker-example-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/container-management-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/container-management-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/container-orchestration-en.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/container-orchestration-es.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/container-orchestration-2-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/container-orchestration-2-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/software-in-production.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/configurability.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/logging.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/monitoring.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/data-in-production-en.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/data-in-production-es.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/law-of-large-systems-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/law-of-large-systems-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/law-of-large-systems-2-en.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/law-of-large-systems-2-es.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/in-production-patterns.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/in-production-patterns-2-en.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/in-production-patterns-2-es.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/load-balancing-en.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/load-balancing-es.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/timeouts.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/bulkheads-3-es.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/steady-state-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/steady-state-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/fail-fast-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/fail-fast-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/let-it-crash.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/handshaking-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/handshaking-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/governor.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/test-harnesses-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/test-harnesses-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/chaos-engineering.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/chaos-engineering-2-en.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/chaos-engineering-2-es.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/testing-in-production-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/testing-in-production-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/types-of-tests-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/types-of-tests-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/load-stress-testing-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/load-stress-testing-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/incidents-post-mortem-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/incidents-post-mortem-es.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/incidents-post-mortem-2-es.png">
+<link rel="preload" as="image" href="/slides/ASW12/images/allocation-2-en.jpg">
+<link rel="preload" as="image" href="/slides/ASW12/images/allocation-2-es.jpg">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/slidevjs/slidev/assets/favicon.png">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta property="slidev:version" content="53.2.1">
+<meta name="description" content="&quot;Software Architecture – Allocation, deployment and software in production (EN/ES)&quot;">
+<meta property="og:title" content="ASW · 12 · Allocation / Disposición - Slidev">
+<meta property="og:description" content="&quot;Software Architecture – Allocation, deployment and software in production (EN/ES)&quot;">  <script type="module" crossorigin src="/slides/ASW12/assets/index-D9q8o-2D.js"></script>
+  <link rel="modulepreload" crossorigin href="/slides/ASW12/assets/rolldown-runtime-BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/slides/ASW12/assets/modules/shiki-DftE4fZS.js">
+  <link rel="modulepreload" crossorigin href="/slides/ASW12/assets/modules/vue-CIDTSO4C.js">
+  <link rel="stylesheet" crossorigin href="/slides/ASW12/assets/modules/shiki-V4-KMA-J.css">
+  <link rel="stylesheet" crossorigin href="/slides/ASW12/assets/index-xmuksdRV.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="mermaid-rendering-container"></div>
+  
+</body>
+</html>

@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/person-silhouette-DIUJxIu4.png`;export{e as t};

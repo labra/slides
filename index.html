@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slides</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:52rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}
+h1,h2{font-weight:500}h2{margin-top:2rem}table{border-collapse:collapse;width:100%}td{padding:.35rem .5rem;border-bottom:1px solid #ddd}
+td:first-child{color:#666;width:3.5rem}td:last-child{text-align:right}a{color:#31849b}a.pdf{font-size:.8em;color:#a04040}
+html[lang=en] body [lang=es],html[lang=es] body [lang=en],html[lang=en] .to-en,html[lang=es] .to-es{display:none}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+#lang-switch{display:inline-flex;align-items:center;gap:.4rem;font:inherit;color:#31849b;background:none;border:1px solid transparent;border-radius:4px;padding:.3rem .6rem;cursor:pointer}
+#lang-switch:hover{background:#f0f5f7;border-color:#c5d9df}
+#lang-switch svg{width:1.25rem;height:1.25rem;fill:currentColor}
+</style>
+<script>
+// Language: ?lang= in the URL, else the last one chosen in this browser (the key is
+// shared with the decks), else the first of the browser's languages we have, else English.
+// In <head>, so that the page never shows first in the other language.
+(function () {
+  var KEY = 'slides-lang', LANGS = ['en', 'es'], root = document.documentElement
+  function known(v) { v = String(v || '').toLowerCase().split('-')[0]; return LANGS.indexOf(v) >= 0 ? v : '' }
+  function stored() { try { return known(localStorage.getItem(KEY)) } catch (e) { return '' } }
+  function show(lang) { root.lang = lang; document.title = lang === 'es' ? 'Transparencias' : 'Slides' }
+  show(known(new URLSearchParams(location.search).get('lang')) || stored()
+    || (navigator.languages || [navigator.language]).map(known).filter(Boolean)[0] || 'en')
+  addEventListener('DOMContentLoaded', function () {
+    document.getElementById('lang-switch').addEventListener('click', function () {
+      var lang = root.lang === 'es' ? 'en' : 'es', url = new URL(location.href)
+      show(lang)
+      try { localStorage.setItem(KEY, lang) } catch (e) {}
+      url.searchParams.set('lang', lang)
+      history.replaceState(null, '', url)
+    })
+  })
+})()
+</script>
+</head><body>
+<header>
+<h1><span lang="en">Slides</span><span lang="es">Transparencias</span></h1>
+<button id="lang-switch" type="button">
+<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M20 18h-1.44a.6.6 0 0 1-.4-.12.8.8 0 0 1-.23-.31L17 15h-5l-1 2.54a.8.8 0 0 1-.22.3.6.6 0 0 1-.4.14H9l4.55-11.47h1.89zm-3.53-4.31L14.89 9.5a12 12 0 0 1-.39-1.24q-.09.37-.19.69l-.19.56-1.58 4.19zm-6.3-1.58a13.4 13.4 0 0 1-2.91-1.41 11.46 11.46 0 0 0 2.81-5.37H12V4H7.31a4 4 0 0 0-.2-.56C6.87 2.79 6.6 2 6.6 2l-1.47.5s.4.89.6 1.5H0v1.33h2.15A11.23 11.23 0 0 0 5 10.7a17.2 17.2 0 0 1-5 2.1q.56.82.87 1.38a23.3 23.3 0 0 0 5.22-2.51 15.6 15.6 0 0 0 3.56 1.77zM3.63 5.33h4.91a8.1 8.1 0 0 1-2.45 4.45 9.1 9.1 0 0 1-2.46-4.45"/></svg>
+<span class="to-es">Español</span><span class="to-en">English</span>
+</button>
+</header>
+<h2><span lang="en">General presentations</span><span lang="es">Presentaciones en general</span></h2>
+<table>
+<tr><td>Shapes4KGs</td><td><a lang="en" href="/slides/Shapes4KGs/?lang=en">Shapes for Knowledge Graphs</a><a lang="es" href="/slides/Shapes4KGs/?lang=es">Shapes for Knowledge Graphs</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.Shapes4KGs_Shapes4KGs.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.Shapes4KGs_Shapes4KGs.pdf">PDF</a></span></td></tr>
+</table>
+<h2><span lang="en">Courses: Semantic Web and Open Data (MTI - Chile)</span><span lang="es">Cursos: Web Semántica y Datos Abiertos (MTI - Chile)</span></h2>
+<table>
+<tr><td>SemanticWebOpenData</td><td><a lang="en" href="/slides/SemanticWebOpenData/?lang=en">Semantic Web and Open Data</a><a lang="es" href="/slides/SemanticWebOpenData/?lang=es">Semantic Web and Open Data</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.SemanticWebOpenData_SemanticWebOpenData.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.SemanticWebOpenData_WebSemanticaDatosAbiertos.pdf">PDF</a></span></td></tr>
+</table>
+<h2><span lang="en">Courses: Software Architecture</span><span lang="es">Cursos: Arquitectura del Software</span></h2>
+<table>
+<tr><td>ASW01</td><td><a lang="en" href="/slides/ASW01/?lang=en">Presentation</a><a lang="es" href="/slides/ASW01/?lang=es">Presentación</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW01_Presentation.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW01_Presentacion.pdf">PDF</a></span></td></tr>
+<tr><td>ASW02</td><td><a lang="en" href="/slides/ASW02/?lang=en">Basic definitions</a><a lang="es" href="/slides/ASW02/?lang=es">Definiciones</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW02_Definitions.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW02_Definiciones.pdf">PDF</a></span></td></tr>
+<tr><td>ASW03</td><td><a lang="en" href="/slides/ASW03/?lang=en">Documentation</a><a lang="es" href="/slides/ASW03/?lang=es">Documentación</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW03_Documentation.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW03_Documentacion.pdf">PDF</a></span></td></tr>
+<tr><td>ASW04</td><td><a lang="en" href="/slides/ASW04/?lang=en">Software architect role</a><a lang="es" href="/slides/ASW04/?lang=es">Rol del arquitecto</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW04_Rol_SoftwareArchitect.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW04_RolArquitectoSoftware.pdf">PDF</a></span></td></tr>
+<tr><td>ASW05</td><td><a lang="en" href="/slides/ASW05/?lang=en">Quality attributes</a><a lang="es" href="/slides/ASW05/?lang=es">Atributos de calidad</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW05_QualityAttributes.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW05_AtributosCalidad.pdf">PDF</a></span></td></tr>
+<tr><td>ASW06</td><td><a lang="en" href="/slides/ASW06/?lang=en">Achieving software architecture</a><a lang="es" href="/slides/ASW06/?lang=es">Alcanzando la arquitectura del software</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW06_AchievingSoftwareArchitecture.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW06_AlcanzandoArquitecturaSoftware.pdf">PDF</a></span></td></tr>
+<tr><td>ASW07</td><td><a lang="en" href="/slides/ASW07/?lang=en">Architecture techniques</a><a lang="es" href="/slides/ASW07/?lang=es">Técnicas arquitectura del software</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW07_ArchitectureTechniques.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW07_TecnicasArquitectura.pdf">PDF</a></span></td></tr>
+<tr><td>ASW08</td><td><a lang="en" href="/slides/ASW08/?lang=en">Construction</a><a lang="es" href="/slides/ASW08/?lang=es">Construcción</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW08_Construction.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW08_Construccion.pdf">PDF</a></span></td></tr>
+<tr><td>ASW09</td><td><a lang="en" href="/slides/ASW09/?lang=en">Modularity</a><a lang="es" href="/slides/ASW09/?lang=es">Modularidad</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW09_Modularity.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW09_Modularidad.pdf">PDF</a></span></td></tr>
+<tr><td>ASW10</td><td><a lang="en" href="/slides/ASW10/?lang=en">Runtime styles</a><a lang="es" href="/slides/ASW10/?lang=es">Estilos en tiempo de ejecución</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW10_Monolithic.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW10_Monolitico.pdf">PDF</a></span></td></tr>
+<tr><td>ASW11</td><td><a lang="en" href="/slides/ASW11/?lang=en">Distributed systems</a><a lang="es" href="/slides/ASW11/?lang=es">Sistemas distribuidos</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW11_DistributedBigDataSystems.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW11_DistribuidosBigData.pdf">PDF</a></span></td></tr>
+<tr><td>ASW12</td><td><a lang="en" href="/slides/ASW12/?lang=en">Allocation</a><a lang="es" href="/slides/ASW12/?lang=es">Disposición</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW12_Allocation.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW12_Disposicion.pdf">PDF</a></span></td></tr>
+<tr><td>ASW13</td><td><a lang="en" href="/slides/ASW13/?lang=en">Business</a><a lang="es" href="/slides/ASW13/?lang=es">Entorno empresarial</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW13_Business.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW13_EntornoEmpresarial.pdf">PDF</a></span></td></tr>
+<tr><td>ASW14</td><td><a lang="en" href="/slides/ASW14/?lang=en">Software Architecture and AI</a><a lang="es" href="/slides/ASW14/?lang=es">Arquitectura del software e IA</a></td><td><span lang="en"><a class="pdf" href="/slides/pdf/EN/EN.ASW14_SoftwareArchitecture_AI.pdf">PDF</a></span><span lang="es"><a class="pdf" href="/slides/pdf/ES/ES.ASW14_ArquitecturaSoftware_IA.pdf">PDF</a></span></td></tr>
+</table>
+</body></html>

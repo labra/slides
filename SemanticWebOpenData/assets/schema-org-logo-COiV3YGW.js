@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/images/schema-org-logo.png`;export{e as t};

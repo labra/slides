@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/sparql-logo-RvClUJ7U.png`;export{e as t};

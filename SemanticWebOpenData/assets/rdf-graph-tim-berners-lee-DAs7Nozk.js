@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/rdf-graph-tim-berners-lee-yBj4KZvQ.png`;export{e as t};

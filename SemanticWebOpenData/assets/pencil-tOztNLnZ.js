@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/pencil-D5hb6Q0a.png`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/shex-logo-square-Cb_aiZrK.png`;export{e as t};
