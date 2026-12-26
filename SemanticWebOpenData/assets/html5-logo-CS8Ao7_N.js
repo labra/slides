@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/html5-logo-DaigmOVJ.png`;export{e as t};

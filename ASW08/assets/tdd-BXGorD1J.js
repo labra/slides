@@ -1,0 +1,1 @@
+var e=`/slides/ASW08/images/tdd.png`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/slides/ASW11/images/kappa-architecture.png`;export{e as t};

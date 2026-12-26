@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/dublin-core-logo-7CGdYk5Y.png`;export{e as t};

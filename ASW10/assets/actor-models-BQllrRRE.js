@@ -1,0 +1,1 @@
+var e=`/slides/ASW10/images/actor-models.jpg`;export{e as t};

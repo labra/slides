@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/excel-logo-0jxKBl9v.png`;export{e as t};

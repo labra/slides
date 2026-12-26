@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/google-knowledge-graph-links-CSE6CBmx.png`;export{e as t};

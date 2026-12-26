@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/wikidata-logo-lLZPI_KT.png`;export{e as t};

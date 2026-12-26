@@ -1,0 +1,1 @@
+import{B as e,E as t,S as n,_t as r,xt as i}from"./modules/shiki-BlR2gfyR.js";import{Pt as a,j as o}from"./index-Bgde3jkK.js";var s=t({__name:`T`,props:{en:{},es:{}},setup(t){let{$slidev:s,$nav:c,$clicksContext:l,$clicks:u,$page:d,$renderContext:f,$frontmatter:p}=a();return(a,s)=>(e(),n(`span`,null,i(r(o)===`es`?t.es:t.en),1))}});export{s as t};

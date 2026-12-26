@@ -1,0 +1,14 @@
+import{t as e}from"./D3Graph-D3SC3oTi.js";import{n as t,t as n}from"./En-BWJ7hucP.js";import{t as r}from"./T-BtUlw0_E.js";import{L as i,M as a,N as o,O as s,X as c,jt as l,k as u,kt as d,ut as f}from"./modules/shiki-CyGprSPD.js";import{t as p}from"./slidev/default-DHaUMxZA.js";import{It as m,Lt as h}from"./index-CA0Qoc_y.js";var g={__name:`SHACL.slides.md__slidev_375`,setup(g){let{$slidev:_,$nav:v,$clicksContext:y,$clicks:b,$page:x,$renderContext:S,$frontmatter:C}=h();return y.setup(),(h,g)=>{let _=r,v=n,y=t,b=e;return c(),u(p,l(i(d(m)(d(C),374))),{default:f(()=>[s(`h1`,null,[o(_,{en:`Constraint components`,es:`Componentes de restricción`})]),o(v,null,{default:f(()=>[...g[0]||=[s(`ul`,null,[s(`li`,null,[a(`Constraints associated with shapes `),s(`ul`,null,[s(`li`,null,`They have parameters whose values specify the constraints`),s(`li`,null,[a(`SHACL-core provides a list of predefined constraint components `),s(`ul`,null,[s(`li`,null,`Most of them have one parameter which identifies them`)])])])])],-1)]]),_:1}),o(y,null,{default:f(()=>[...g[1]||=[s(`ul`,null,[s(`li`,null,[a(`Restricciones asociadas a las shapes `),s(`ul`,null,[s(`li`,null,`Tienen parámetros cuyos valores especifican las restricciones`),s(`li`,null,[a(`SHACL-core ofrece una lista de componentes de restricción predefinidos `),s(`ul`,null,[s(`li`,null,`La mayoría tienen un parámetro que los identifica`)])])])])],-1)]]),_:1}),o(b,{w:100,h:30,nodes:[{id:`conv`,x:33,y:4,w:36,h:8,shape:`box`,stroke:`#4472c4`,fs:.55,cls:`code`,label:[`Convention:
+    Parameter:              sh:xx
+    Constraint component:   sh:xxConstraintComponent`,`Convención:
+    Parámetro:                  sh:xx
+    Componente de restricción:  sh:xxConstraintComponent`]},{id:`code`,x:33,y:14,w:36,h:7,shape:`box`,mono:!0,cls:`code`,fs:.62,label:`:UserShape a           sh:NodeShape ;
+           sh:nodeKind sh:IRI .`},{id:`cc`,x:10,y:26,w:20,h:6,shape:`text`,fs:.55,label:[`Constraint component
+sh:nodeKindConstraintComponent`,`Componente de restricción
+sh:nodeKindConstraintComponent`]},{id:`par`,x:41,y:26,w:12,h:6,shape:`box`,stroke:`#4472c4`,fs:.55,label:[`Parameter
+sh:nodeKind`,`Parámetro
+sh:nodeKind`]},{id:`val`,x:58,y:26,w:14,h:6,shape:`box`,stroke:`#4472c4`,fs:.55,label:[`Value of Parameter
+sh:IRI`,`Valor del parámetro
+sh:IRI`]},{id:`note`,x:85,y:21,w:22,h:7,shape:`box`,fill:`#f2f2f2`,fs:.5,label:[`NOTE: Custom constraint components
+can be defined in SHACL-SPARQL`,`NOTA: se pueden definir componentes de
+restricción propios en SHACL-SPARQL`]}],edges:[{from:`par`,to:{x:39,y:17},head:`none`,color:`#4472c4`},{from:`val`,to:{x:47,y:17},head:`none`,color:`#4472c4`}]})]),_:1},16)}}};export{g as default};

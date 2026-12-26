@@ -1,0 +1,1 @@
+var e=`/slides/ASW03/images/arc42-quality-scenarios.png`;export{e as t};

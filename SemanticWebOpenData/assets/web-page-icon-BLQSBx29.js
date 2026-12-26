@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/web-page-icon-BhJmLXFa.png`;export{e as t};

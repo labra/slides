@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/rudof_wasm_bg-CQwSgZAG.wasm`;export{e as default};

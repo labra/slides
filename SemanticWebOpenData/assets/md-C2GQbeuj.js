@@ -1,0 +1,8 @@
+import{t as e}from"./D3Graph-D3SC3oTi.js";import{t}from"./T-BtUlw0_E.js";import{L as n,N as r,O as i,X as a,jt as o,k as s,kt as c,ut as l}from"./modules/shiki-CyGprSPD.js";import{t as u}from"./slidev/default-DHaUMxZA.js";import{It as d,Lt as f}from"./index-CA0Qoc_y.js";import{t as p}from"./producer-BOSlwPVh.js";import{n as m,t as h}from"./server-icon-JG9yJrQC.js";var g={class:`canvas`},_={class:`at-5-20-90`},v={__name:`intro_semantic_web.slides.md__slidev_21`,setup(v){let{$slidev:y,$nav:b,$clicksContext:x,$clicks:S,$page:C,$renderContext:w,$frontmatter:T}=f();return x.setup(),(f,v)=>{let y=t,b=e;return a(),s(u,o(n(c(d)(c(T),20))),{default:l(()=>[i(`h1`,null,[r(y,{en:`HTTP conceptual schema`,es:`Esquema conceptual de HTTP`})]),i(`div`,g,[i(`div`,_,[r(b,{w:90,h:36,"edge-fs":1.7,nodes:[{id:`user`,x:6,y:19,w:10,h:16,shape:`text`,img:c(p),imgH:78,label:[`User`,`Usuario`],fs:1},{id:`client`,x:19,y:18,w:15,h:22,shape:`text`,img:c(m),imgH:74,label:[`Browser
+Client`,`Navegador
+Cliente`],fs:1},{id:`www`,x:52,y:17,w:18,h:17,shape:`box`,label:`WWW
+HTTP`,fill:`#003366`,color:`#fff`,fs:1},{id:`server`,x:82,y:18,w:12,h:21,shape:`text`,img:c(h),imgH:82,label:[`Server`,`Servidor`],fs:1}],edges:[{from:`client`,to:`www`,label:[`Request
+URI`,`Petición
+URI`],bend:-.3,ly:-4},{from:`www`,to:`server`,bend:-.3},{from:`server`,to:`www`,bend:-.3},{from:`www`,to:`client`,label:[`Representation
+Response`,`Representación
+Respuesta`],bend:-.3,ly:2.2}]},null,8,[`nodes`])])])]),_:1},16)}}};export{v as default};
