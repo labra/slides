@@ -1,0 +1,1 @@
+var e=`/slides/Shapes4KGs/images/light-bulb.png`;export{e as t};

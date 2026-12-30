@@ -1,0 +1,1 @@
+var e=`/slides/ASW11/images/lambda-architecture.png`;export{e as t};

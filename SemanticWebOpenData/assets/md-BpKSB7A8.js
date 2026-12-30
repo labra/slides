@@ -1,0 +1,8 @@
+import{t as e}from"./D3Graph-CRGnyrP_.js";import{t}from"./T-MqO23eNj.js";import{At as n,Mt as r,O as i,P as a,R as o,Z as s,dt as c,k as l}from"./modules/shiki-CNKmsLeP.js";import{t as u}from"./slidev/default-D9xthNSW.js";import{It as d,Lt as f}from"./index-CxopHjwr.js";import{t as p}from"./producer-BOSlwPVh.js";import{n as m,t as h}from"./server-icon-JG9yJrQC.js";var g={class:`canvas`},_={class:`at-5-20-90`},v={__name:`evolution_web.slides.md__slidev_21`,setup(v){let{$slidev:y,$nav:b,$clicksContext:x,$clicks:S,$page:C,$renderContext:w,$frontmatter:T}=f();return x.setup(),(f,v)=>{let y=t,b=e;return s(),l(u,r(o(n(d)(n(T),20))),{default:c(()=>[i(`h1`,null,[a(y,{en:`HTTP conceptual schema`,es:`Esquema conceptual de HTTP`})]),i(`div`,g,[i(`div`,_,[a(b,{w:90,h:36,"edge-fs":1.7,nodes:[{id:`user`,x:6,y:19,w:10,h:16,shape:`text`,cls:`flip`,img:n(p),imgH:78,label:[`User`,`Usuario`],fs:1},{id:`client`,x:19,y:18,w:15,h:22,shape:`text`,img:n(m),imgH:74,label:[`Browser
+Client`,`Navegador
+Cliente`],fs:1},{id:`www`,x:51,y:18,w:24,h:21,shape:`cloud`,layer:`background`,label:`WWW
+HTTP`,fill:`#DCE9F7`,stroke:`#5B9BD5`,color:`#003366`,fs:1},{id:`server`,x:82,y:18,w:12,h:21,shape:`text`,img:n(h),imgH:82,label:[`Server`,`Servidor`],fs:1}],edges:[{from:`client`,to:`server`,label:[`Request
+URI`,`Petición
+URI`],shift:-3.2,bend:-.07,lx:-18,ly:-2.9},{from:`server`,to:`client`,label:[`Representation
+Response`,`Representación
+Respuesta`],shift:-3.2,bend:-.07,lx:-18,ly:1.7}]},null,8,[`nodes`])])])]),_:1},16)}}};export{v as default};

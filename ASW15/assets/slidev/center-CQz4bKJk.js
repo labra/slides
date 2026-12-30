@@ -1,0 +1,1 @@
+import{B as e,S as t,U as n,y as r}from"../modules/shiki-BlR2gfyR.js";import{Yt as i}from"../index-BRQbE8gs.js";var a={},o={class:`slidev-layout center h-full grid place-content-center`},s={class:`my-auto`};function c(i,a){return e(),t(`div`,o,[r(`div`,s,[n(i.$slots,`default`)])])}var l=i(a,[[`render`,c]]);export{l as t};

@@ -1,0 +1,1 @@
+var e=`/slides/ASW04/images/person-purple.png`;export{e as t};

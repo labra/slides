@@ -1,0 +1,1 @@
+var e=`/slides/Shapes4KGs/images/dublin-core-logo.png`,t=`/slides/Shapes4KGs/images/excel-logo.png`;export{e as n,t};

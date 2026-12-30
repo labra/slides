@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/rdf-logo-BAy6z76_.png`;export{e as t};

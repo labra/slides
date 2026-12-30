@@ -1,0 +1,10 @@
+import{t as e}from"./slidev/CodeBlockWrapper-DFi6s9_7.js";import{t}from"./T-MqO23eNj.js";import{At as n,Mt as r,N as i,O as a,P as o,R as s,Z as c,dt as l,ft as u,j as d,k as f,nt as p}from"./modules/shiki-CNKmsLeP.js";import{t as m}from"./slidev/default-D9xthNSW.js";import{It as h,Lt as g}from"./index-CxopHjwr.js";var _={class:`canvas`},v={class:`body-text whitespace-nowrap at-17.5-20.6-63.8-22.9`},y={class:`code-box framed-blue fs-md at-18.1-29-54.1-41.8`},b={__name:`evolution_web.slides.md__slidev_33`,setup(b){let{$slidev:x,$nav:S,$clicksContext:C,$clicks:w,$page:T,$renderContext:E,$frontmatter:D}=g();return C.setup(),(g,b)=>{let x=t,S=e,C=p(`fit`);return c(),f(m,r(s(n(h)(n(D),32))),{default:l(()=>[a(`h1`,null,[o(x,{en:`HTTP responses`,es:`Respuestas HTTP`})]),a(`div`,_,[a(`div`,v,[o(x,{en:`Example`,es:`Ejemplo`})]),u((c(),d(`div`,y,[o(S,{title:``,ranges:[]},{default:l(()=>[...b[0]||=[a(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[a(`code`,{class:`language-txt`},[a(`span`,{class:`line`},[a(`span`,null,`HTTP/1.1 200 OK`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`Date: Fri, 17 Nov 2006 15:36:32 GMT`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`Server: Apache`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`Last-Modified: Fri, 17 Nov 2006 09:05:32 GMT`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`Content-length: 43305`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`Content-type: text/html`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`<!DOCTYPE html>`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`<html>`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,` …`)]),i(`
+`),a(`span`,{class:`line`},[a(`span`,null,`</html>`)])])],-1)]]),_:1})])),[[C]])])]),_:1},16)}}};export{b as default};

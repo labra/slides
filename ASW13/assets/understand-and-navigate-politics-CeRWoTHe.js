@@ -1,0 +1,1 @@
+var e=`/slides/ASW13/images/understand-and-navigate-politics.jpg`;export{e as t};

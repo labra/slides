@@ -1,0 +1,1 @@
+var e=`/slides/ASW08/images/stakeholder1.png`;export{e as t};

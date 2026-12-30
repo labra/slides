@@ -1,0 +1,17 @@
+import{t as e}from"./slidev/CodeBlockWrapper-DFi6s9_7.js";import{n as t,t as n}from"./En-CpSqFbNt.js";import{t as r}from"./T-MqO23eNj.js";import{At as i,Mt as a,N as o,O as s,P as c,R as l,Z as u,dt as d,ft as f,j as p,k as m,nt as h}from"./modules/shiki-CNKmsLeP.js";import{t as g}from"./slidev/default-D9xthNSW.js";import{It as _,Lt as v}from"./index-CxopHjwr.js";var y={class:`canvas`},b={class:`body-text at-5-21.1-88.7-19.7`},x={class:`code-box fs-md at-10.4-43-84.7-41.7`},S={__name:`sparql.slides.md__slidev_244`,setup(S){let{$slidev:C,$nav:w,$clicksContext:T,$clicks:E,$page:D,$renderContext:O,$frontmatter:k}=v();return T.setup(),(v,S)=>{let C=r,w=n,T=t,E=e,D=h(`fit`);return u(),m(g,a(l(i(_)(i(k),243))),{default:d(()=>[s(`h1`,null,[c(C,{en:`Query patterns`,es:`Patrones de consulta`})]),s(`div`,y,[f((u(),p(`div`,b,[c(w,null,{default:d(()=>[...S[0]||=[s(`ul`,null,[s(`li`,null,`Query patterns are made of triple patterns`),s(`li`,null,`Triple pattern = RDF triples that can contain variables`),s(`li`,null,`Examples`)],-1)]]),_:1}),c(T,null,{default:d(()=>[...S[1]||=[s(`ul`,null,[s(`li`,null,`Los patrones de la consulta se forman a partir de patrones de tripletas`),s(`li`,null,`Patrón de tripleta = Tripletas RDF que pueden contener variables`),s(`li`,null,`Ejemplos`)],-1)]]),_:1})])),[[D]]),f((u(),p(`div`,x,[c(w,null,{default:d(()=>[c(E,{title:``,ranges:[]},{default:d(()=>[...S[2]||=[s(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[s(`code`,{class:`language-txt`},[s(`span`,{class:`line`},[s(`span`,null,`uni:biology dc:creator ?c  resources that are dc:creator of uni:biology`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`,null,`?r dc:creator uni:alice    resources whose dc:creator is uni:alice`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`,null,`?r dc:creator ?c           all resources related by dc:creator`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`,null,`uni:biology ?p uni:alice   properties that relate uni:biology to uni:alice`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`,null,`?x ?p ?y                   all the triples`)])])],-1)]]),_:1})]),_:1}),c(T,null,{default:d(()=>[c(E,{title:``,ranges:[]},{default:d(()=>[...S[3]||=[s(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[s(`code`,{class:`language-txt`},[s(`span`,{class:`line`},[s(`span`,null,`uni:biology dc:creator ?c  recursos que son dc:creator de uni:biology`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`,null,`?r dc:creator uni:alice    recursos cuyo dc:creator es uni:alice`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`,null,`?r dc:creator ?c           todos los recursos relacionados por dc:creator`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`,null,`uni:biology ?p uni:alice   propiedades que relacionan uni:biology con uni:alice`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`,null,`?x ?p ?y                   todas las tripletas`)])])],-1)]]),_:1})]),_:1})])),[[D]])])]),_:1},16)}}};export{S as default};

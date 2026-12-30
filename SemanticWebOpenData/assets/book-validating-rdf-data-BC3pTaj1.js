@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/book-validating-rdf-data-BNSUXGab.jpg`;export{e as t};

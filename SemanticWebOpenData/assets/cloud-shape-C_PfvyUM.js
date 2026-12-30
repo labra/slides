@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/cloud-shape-BQn-M7-g.png`;export{e as t};

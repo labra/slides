@@ -1,0 +1,1 @@
+var e=`/slides/ASW09/images/stork.jpg`;export{e as t};

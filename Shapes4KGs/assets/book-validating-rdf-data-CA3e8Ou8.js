@@ -1,0 +1,1 @@
+var e=`/slides/Shapes4KGs/images/book-validating-rdf-data.jpg`;export{e as t};

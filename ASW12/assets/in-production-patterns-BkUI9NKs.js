@@ -1,0 +1,1 @@
+var e=`/slides/ASW12/images/in-production-patterns.jpg`;export{e as t};

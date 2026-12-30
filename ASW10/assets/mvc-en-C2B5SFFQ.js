@@ -1,0 +1,1 @@
+var e=`/slides/ASW10/images/mvc-en.jpg`;export{e as t};

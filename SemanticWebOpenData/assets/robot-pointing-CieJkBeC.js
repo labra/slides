@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/robot-pointing-Q-Px9fYd.jpg`;export{e as t};

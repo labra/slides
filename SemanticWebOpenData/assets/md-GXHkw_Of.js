@@ -1,0 +1,9 @@
+import{t as e}from"./DragDiagram-CJsh5MNt.js";import{t}from"./T-MqO23eNj.js";import{At as n,Mt as r,O as i,P as a,R as o,Z as s,dt as c,k as l}from"./modules/shiki-CNKmsLeP.js";import{t as u}from"./slidev/default-D9xthNSW.js";import{It as d,Lt as f}from"./index-CxopHjwr.js";var p={class:`text-center text-base mt-1`},m={__name:`ontologies.slides.md__slidev_588`,setup(m){let{$slidev:h,$nav:g,$clicksContext:_,$clicks:v,$page:y,$renderContext:b,$frontmatter:x}=f();return _.setup(),(f,m)=>{let h=t,g=e;return s(),l(u,r(o(n(d)(n(x),587))),{default:c(()=>[i(`h1`,null,[a(h,{en:`Semantic tableaux: example 3 (tree)`,es:`Tableaux semánticos: ejemplo 3 (árbol)`})]),a(g,{width:1e3,height:235,nodes:[{id:`root`,en:`x : ∀ h ¬P ∨ A, ¬A ∨ P, P, ∀ h ¬P`,es:`x : ∀ h ¬P ∨ A, ¬A ∨ P, P, ∀ h ¬P`,x:500,y:22,w:290},{id:`l`,en:`x : ∀ h ¬P, ¬A ∨ P, P`,es:`x : ∀ h ¬P, ¬A ∨ P, P`,x:260,y:108,w:200},{id:`r`,en:`x : A, ¬A ∨ P, P, ∀ h ¬P`,es:`x : A, ¬A ∨ P, P, ∀ h ¬P`,x:750,y:108,w:220},{id:`ll`,en:`x : ∀ h ¬P, ¬A, P
+✔ model`,es:`x : ∀ h ¬P, ¬A, P
+✔ modelo`,x:125,y:205,w:190,kind:`result`},{id:`lr`,en:`x : ∀ h ¬P, P
+✔ model`,es:`x : ∀ h ¬P, P
+✔ modelo`,x:385,y:205,w:170,kind:`result`},{id:`rl`,en:`x : A, ¬A, P, ∀ h ¬P
+✘ A, ¬A`,es:`x : A, ¬A, P, ∀ h ¬P
+✘ A, ¬A`,x:635,y:205,w:200,kind:`contradiction`},{id:`rr`,en:`x : A, P, ∀ h ¬P
+✔ model`,es:`x : A, P, ∀ h ¬P
+✔ modelo`,x:875,y:205,w:180,kind:`result`}],links:[{from:`root`,to:`l`,en:`∀ h ¬P`,es:`∀ h ¬P`,dx:-34},{from:`root`,to:`r`,en:`A`,es:`A`,dx:18},{from:`l`,to:`ll`,en:`¬A`,es:`¬A`,dx:-20},{from:`l`,to:`lr`,en:`P`,es:`P`,dx:18},{from:`r`,to:`rl`,en:`¬A`,es:`¬A`,dx:-20},{from:`r`,to:`rr`,en:`P`,es:`P`,dx:18}]}),i(`div`,p,[a(h,{en:`A model is found ⇒ the reasoning is not correct: a person can have no children`,es:`Se encuentra un modelo ⇒ el razonamiento no es correcto: una persona puede no tener hijos`})])]),_:1},16)}}};export{m as default};

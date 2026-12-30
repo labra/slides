@@ -1,0 +1,179 @@
+<!doctype html>
+<!--
+  Gate of a password-protected deck (see protect.mjs). It knows nothing of
+  the deck: it derives the key from the password, checks it by decrypting
+  manifest.bin, keeps it (non-extractable) in IndexedDB for the service
+  worker (sw.js) and reloads: the service worker then serves the deck.
+  `?lock` forgets the key. `?lang=es` shows this page in Spanish;
+  without it, the last language chosen or else the browser's language is used.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Protected slides</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: light dark; --fg: #222; --bg: #f6f6f4; --card: #fff; --line: #ccc; --accent: #31849b; --ko: #c62828; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #eee; --bg: #1b1b1b; --card: #262626; --line: #444; --accent: #5fb3c8; --ko: #ef7070; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 16px; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, sans-serif; }
+  form { width: min(24rem, 100%); background: var(--card); border: 1px solid var(--line); border-radius: 0.6rem; padding: 1.5rem; }
+  h1 { margin: 0 0 0.4rem; font-size: 1.3rem; font-weight: 600; }
+  p { margin: 0 0 1rem; opacity: 0.8; font-size: 0.95rem; }
+  label { display: block; font-size: 0.9rem; margin-bottom: 0.3rem; }
+  input[type=password] { width: 100%; padding: 0.55rem 0.7rem; font: inherit; border: 1px solid var(--line); border-radius: 0.4rem; background: transparent; color: inherit; }
+  button { margin-top: 1rem; width: 100%; padding: 0.6rem; font: inherit; font-weight: 600; color: #fff; background: var(--accent); border: 0; border-radius: 0.4rem; cursor: pointer; }
+  button:disabled { opacity: 0.6; cursor: wait; }
+  #msg { min-height: 1.5em; margin: 0.8rem 0 0; color: var(--ko); font-size: 0.9rem; }
+  .lang { margin-top: 1rem; font-size: 0.85rem; text-align: right; }
+  .lang a { color: var(--accent); }
+</style>
+</head>
+<body>
+<form id="gate" autocomplete="off">
+  <h1 data-t="title">Protected slides</h1>
+  <p data-t="intro">These slides are private. Enter the password to see them.</p>
+  <label for="pw" data-t="label">Password</label>
+  <input id="pw" type="password" required autofocus>
+  <button id="go" type="submit" data-t="open">Open</button>
+  <p id="msg" role="alert"></p>
+  <div class="lang"><a id="lang" href="?lang=es">Español</a></div>
+</form>
+<script>
+(() => {
+  const TEXT = {
+    en: { title: 'Protected slides', intro: 'These slides are private. Enter the password to see them.', label: 'Password', open: 'Open', wrong: 'Wrong password.', checking: 'Checking…', nosw: 'This browser cannot open protected slides (service workers are off, e.g. in a private window).', other: 'Español', otherLang: 'es' },
+    es: { title: 'Transparencias protegidas', intro: 'Estas transparencias son privadas. Escribe la contraseña para verlas.', label: 'Contraseña', open: 'Abrir', wrong: 'Contraseña incorrecta.', checking: 'Comprobando…', nosw: 'Este navegador no puede abrir transparencias protegidas (los service workers están desactivados, p. ej. en una ventana privada).', other: 'English', otherLang: 'en' },
+  }
+  const params = new URLSearchParams(location.search)
+  const hashLang = (location.hash.match(/[?&]lang=(en|es)/) || [])[1]
+  // the same order as composables/useLang.ts of the addon, so that the deck opens in the same language
+  let storedLang
+  try { storedLang = localStorage.getItem('slides-lang') } catch {}
+  const lang = [params.get('lang'), hashLang, storedLang, ...(navigator.languages ?? []).map(l => l.split('-')[0])]
+    .find(l => Object.hasOwn(TEXT, l)) ?? 'en'
+  const T = TEXT[lang]
+  document.documentElement.lang = lang
+  document.title = T.title
+  for (const el of document.querySelectorAll('[data-t]')) el.textContent = T[el.dataset.t]
+  const other = new URL(location.href)
+  other.searchParams.set('lang', T.otherLang)
+  const langLink = document.getElementById('lang')
+  langLink.textContent = T.other
+  langLink.href = other.href
+
+  const SCOPE = new URL('./', location.href).pathname
+  const DB = 'slides-protected'
+  const STORE = 'keys'
+  const msg = document.getElementById('msg')
+  const button = document.getElementById('go')
+
+  function db() {
+    return new Promise((resolve, reject) => {
+      const req = indexedDB.open(DB, 1)
+      req.onupgradeneeded = () => req.result.createObjectStore(STORE)
+      req.onsuccess = () => resolve(req.result)
+      req.onerror = () => reject(req.error)
+    })
+  }
+  async function keyOp(mode, op) {
+    const d = await db()
+    return new Promise((resolve, reject) => {
+      const req = op(d.transaction(STORE, mode).objectStore(STORE))
+      req.onsuccess = () => resolve(req.result)
+      req.onerror = () => reject(req.error)
+    })
+  }
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0))
+
+  async function checkKey(key) {
+    const res = await fetch('manifest.bin', { cache: 'no-store' })
+    const buf = await res.arrayBuffer()
+    await crypto.subtle.decrypt({ name: 'AES-GCM', iv: buf.slice(0, 12) }, key, buf.slice(12)) // throws if wrong
+  }
+
+  async function deriveKey(password) {
+    const p = await (await fetch('protect.json', { cache: 'no-store' })).json()
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey'])
+    return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: b64(p.salt), iterations: p.iterations }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt'])
+  }
+
+  /** Hand the key to the service worker and reload: the deck is then served decrypted. */
+  async function enter(key) {
+    await keyOp('readwrite', s => s.put(key, SCOPE))
+    await navigator.serviceWorker.register('sw.js')
+    await navigator.serviceWorker.ready
+    const url = new URL(location.href)
+    url.searchParams.delete('lock')
+    // guard against a reload loop if the service worker cannot serve the deck
+    const tries = Number(sessionStorage.getItem('protected-tries') || 0)
+    if (tries > 2) {
+      sessionStorage.removeItem('protected-tries')
+      msg.textContent = T.nosw
+      return
+    }
+    sessionStorage.setItem('protected-tries', String(tries + 1))
+    // (replace() to the same URL with a #fragment would not reload the page)
+    if (url.href === location.href)
+      location.reload()
+    else
+      location.replace(url.href)
+  }
+
+  async function start() {
+    if (!('serviceWorker' in navigator) || !window.indexedDB || !crypto.subtle) {
+      msg.textContent = T.nosw
+      button.disabled = true
+      return
+    }
+    if (params.has('lock')) {
+      await keyOp('readwrite', s => s.delete(SCOPE))
+      sessionStorage.removeItem('protected-tries')
+      return
+    }
+    // a key kept from an earlier visit (e.g. the browser dropped the service worker)
+    try {
+      const key = await keyOp('readonly', s => s.get(SCOPE))
+      if (key) {
+        await checkKey(key)
+        await enter(key)
+      }
+    }
+    catch {
+      await keyOp('readwrite', s => s.delete(SCOPE)).catch(() => {})
+    }
+  }
+
+  document.getElementById('gate').addEventListener('submit', async (e) => {
+    e.preventDefault()
+    button.disabled = true
+    msg.textContent = ''
+    button.textContent = T.checking
+    try {
+      const key = await deriveKey(document.getElementById('pw').value)
+      try {
+        await checkKey(key)
+      }
+      catch {
+        msg.textContent = T.wrong
+        return
+      }
+      sessionStorage.removeItem('protected-tries')
+      await enter(key)
+    }
+    catch (err) {
+      msg.textContent = String(err && err.message || err)
+    }
+    finally {
+      button.disabled = false
+      button.textContent = T.open
+    }
+  })
+
+  start()
+})()
+</script>
+</body>
+</html>

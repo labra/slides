@@ -1,0 +1,1 @@
+var e=`/slides/ASW07/images/architect-architecturetechniques.png`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/slides/Shapes4KGs/images/new-badge.png`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/slides/Shapes4KGs/images/shex-logo.png`;export{e as t};

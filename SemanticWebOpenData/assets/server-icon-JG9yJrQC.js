@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/laptop-icon-BdCO9Mz_.jpg`,t=`/slides/SemanticWebOpenData/assets/server-icon-BqFZTTC2.png`;export{e as n,t};

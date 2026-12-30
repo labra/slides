@@ -1,0 +1,1 @@
+var e=`/slides/SemanticWebOpenData/assets/producer-BXCm6JJY.png`;export{e as t};

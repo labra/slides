@@ -1,0 +1,1 @@
+var e=`/slides/ASW09/images/ball-of-mud.jpg`;export{e as t};

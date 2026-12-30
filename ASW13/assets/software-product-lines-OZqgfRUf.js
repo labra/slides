@@ -1,0 +1,1 @@
+var e=`/slides/ASW13/images/software-product-lines.jpg`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/slides/ASW06/images/technical-debt.jpg`;export{e as t};
